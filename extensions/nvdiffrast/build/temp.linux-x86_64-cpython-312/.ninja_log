@@ -1,0 +1,16 @@
+# ninja log v7
+0	346	1781868868761074181	/kaggle/working/TRELLIS/extensions/nvdiffrast/build/temp.linux-x86_64-cpython-312/nvdiffrast/common/common.o	30fa66144f5e9b20
+1	349	1781868868762074275	/kaggle/working/TRELLIS/extensions/nvdiffrast/build/temp.linux-x86_64-cpython-312/nvdiffrast/common/cudaraster/impl/CudaRaster.o	6deda0c0d29e4d4b
+349	3660	1781868869110107036	/kaggle/working/TRELLIS/extensions/nvdiffrast/build/temp.linux-x86_64-cpython-312/nvdiffrast/common/rasterize.o	ced7b8dca8673e96
+0	3693	1781868868761074181	/kaggle/working/TRELLIS/extensions/nvdiffrast/build/temp.linux-x86_64-cpython-312/nvdiffrast/common/antialias.o	7900f29450448a17
+346	3880	1781868869107106753	/kaggle/working/TRELLIS/extensions/nvdiffrast/build/temp.linux-x86_64-cpython-312/nvdiffrast/common/interpolate.o	b18effd619ee9626
+4	6008	1781868868765074558	/kaggle/working/TRELLIS/extensions/nvdiffrast/build/temp.linux-x86_64-cpython-312/nvdiffrast/common/cudaraster/impl/RasterImpl_.o	5f8f5f8b44486131
+3693	19804	1781868872454421836	/kaggle/working/TRELLIS/extensions/nvdiffrast/build/temp.linux-x86_64-cpython-312/nvdiffrast/common/texture_.o	a06e89c59aa85ce8
+1	76213	1781868868762074275	/kaggle/working/TRELLIS/extensions/nvdiffrast/build/temp.linux-x86_64-cpython-312/nvdiffrast/common/cudaraster/impl/Buffer.o	c97cc05e0140f056
+1	76388	1781868868762074275	/kaggle/working/TRELLIS/extensions/nvdiffrast/build/temp.linux-x86_64-cpython-312/nvdiffrast/common/cudaraster/impl/RasterImpl.o	27d63bcd1a301bbc
+3661	76900	1781868872422418823	/kaggle/working/TRELLIS/extensions/nvdiffrast/build/temp.linux-x86_64-cpython-312/nvdiffrast/common/texture.o	5a0ae2741762a62e
+3880	80526	1781868872641439440	/kaggle/working/TRELLIS/extensions/nvdiffrast/build/temp.linux-x86_64-cpython-312/nvdiffrast/torch/torch_antialias.o	de4e96ca6c75fb2d
+6008	87497	1781868874769639882	/kaggle/working/TRELLIS/extensions/nvdiffrast/build/temp.linux-x86_64-cpython-312/nvdiffrast/torch/torch_bindings.o	b387c1af1cd1af3d
+19804	89064	1781868888564939761	/kaggle/working/TRELLIS/extensions/nvdiffrast/build/temp.linux-x86_64-cpython-312/nvdiffrast/torch/torch_interpolate.o	bd8e99df63b20d1b
+76238	114320	1781868944999257892	/kaggle/working/TRELLIS/extensions/nvdiffrast/build/temp.linux-x86_64-cpython-312/nvdiffrast/torch/torch_rasterize.o	2b45790bdc273b74
+76392	115640	1781868945153272417	/kaggle/working/TRELLIS/extensions/nvdiffrast/build/temp.linux-x86_64-cpython-312/nvdiffrast/torch/torch_texture.o	bf5343a33ee5ff9f
